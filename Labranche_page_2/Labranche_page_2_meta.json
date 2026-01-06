@@ -1,0 +1,103 @@
+{
+  "table_of_contents": [
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES Reuters DataScope Real-time",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          17.23551637279597,
+          97.47105966162066
+        ],
+        [
+          251.7884130982368,
+          97.47105966162066
+        ],
+        [
+          251.7884130982368,
+          119.228515625
+        ],
+        [
+          17.23551637279597,
+          119.228515625
+        ]
+      ]
+    },
+    {
+      "title": "Jsage rights for Information",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          21.78955078125,
+          133.20703125
+        ],
+        [
+          119.98779296875,
+          133.20703125
+        ],
+        [
+          118.82568359375,
+          139.78515625
+        ],
+        [
+          20.62744140625,
+          139.78515625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          79
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Span",
+          6
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 3,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\Labranche_page_2"
+}

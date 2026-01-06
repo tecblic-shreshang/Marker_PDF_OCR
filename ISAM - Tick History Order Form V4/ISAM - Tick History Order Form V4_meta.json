@@ -1,0 +1,276 @@
+{
+  "table_of_contents": [
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES\nThomson Reuters Tick History",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          60.69899244332494,
+          86.22439893143365
+        ],
+        [
+          276.5176322418136,
+          86.22439893143365
+        ],
+        [
+          276.5176322418136,
+          107.96794300979519
+        ],
+        [
+          60.69899244332494,
+          107.96794300979519
+        ]
+      ]
+    },
+    {
+      "title": "Jon Rowland\nISAM Services (UK) Ltd\n52 Queen Anne Street\nLondon, W1G 8HI\njon.rowland@isamfunds.com\n+44 20 7258 9940",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          58.10546875,
+          269.2919921875
+        ],
+        [
+          242.880859375,
+          269.2919921875
+        ],
+        [
+          242.880859375,
+          331.40160284951025
+        ],
+        [
+          58.10546875,
+          331.40160284951025
+        ]
+      ]
+    },
+    {
+      "title": "Research & Analysis\n1 700\nTotal Monthly Charges\nGBP\n1.700",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          59.949622166246854,
+          469.9248046875
+        ],
+        [
+          534.27978515625,
+          468.2802734375
+        ],
+        [
+          533.11767578125,
+          503.10062333036507
+        ],
+        [
+          59.55810546875,
+          503.10062333036507
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          61.30126953125,
+          510.2158203125
+        ],
+        [
+          92.09716796875,
+          508.5712890625
+        ],
+        [
+          90.93505859375,
+          517.6162109375
+        ],
+        [
+          60.13916015625,
+          519.2607421875
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          62.46337890625,
+          570.2412109375
+        ],
+        [
+          144.39208984375,
+          570.2412109375
+        ],
+        [
+          143.22998046875,
+          579.2861328125
+        ],
+        [
+          61.30126953125,
+          579.2861328125
+        ]
+      ]
+    },
+    {
+      "title": "",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          63.3349609375,
+          671.3798828125
+        ],
+        [
+          109.8193359375,
+          671.3798828125
+        ],
+        [
+          109.8193359375,
+          680.4248046875
+        ],
+        [
+          63.3349609375,
+          680.4248046875
+        ]
+      ]
+    },
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES Thomson Reuters Tick History",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          60.69899244332494,
+          86.22439893143365
+        ],
+        [
+          276.5176322418136,
+          85.9267578125
+        ],
+        [
+          276.5176322418136,
+          107.96794300979519
+        ],
+        [
+          60.69899244332494,
+          108.1279296875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          200
+        ],
+        [
+          "Line",
+          37
+        ],
+        [
+          "Span",
+          35
+        ],
+        [
+          "Table",
+          7
+        ],
+        [
+          "SectionHeader",
+          6
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "PageFooter",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 8,
+        "llm_error_count": 0,
+        "llm_tokens_used": 7924,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          24
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Span",
+          12
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 3,
+        "llm_error_count": 2,
+        "llm_tokens_used": 2623,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\ISAM - Tick History Order Form V4"
+}

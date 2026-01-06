@@ -1,0 +1,34 @@
+{
+  "document_name": "TRSC ORDER FORM - ENTERPRISE SERVICES Reuters DataScope Real-time",
+  "contract_start": null,
+  "contract_end": null,
+  "business_activity": [
+    {
+      "asset": "Programmatic / Automated Trading",
+      "site_type": null,
+      "number_of_instruments": 15000,
+      "years_of_history": null,
+      "activity_type": null
+    },
+    {
+      "asset": "Portfolio Management & Valuations",
+      "site_type": null,
+      "number_of_instruments": 15000,
+      "years_of_history": null,
+      "activity_type": null
+    },
+    {
+      "asset": "Instrument Pricing",
+      "site_type": null,
+      "number_of_instruments": 15000,
+      "years_of_history": null,
+      "activity_type": null
+    }
+  ],
+  "key_dates": [
+    {
+      "title": "Date Signed",
+      "date": "20/11/2009"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "table_of_contents": [
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES Thomson Reuters Tick History",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          60.69899244332494,
+          86.22439893143365
+        ],
+        [
+          276.5176322418136,
+          85.9267578125
+        ],
+        [
+          276.5176322418136,
+          107.96794300979519
+        ],
+        [
+          60.69899244332494,
+          108.1279296875
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          24
+        ],
+        [
+          "TableCell",
+          24
+        ],
+        [
+          "Span",
+          12
+        ],
+        [
+          "ListItem",
+          5
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "PageFooter",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 1,
+        "llm_error_count": 2,
+        "llm_tokens_used": 996,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "C:\\Marker_PDF\\output\\ISAM_page_2"
+}

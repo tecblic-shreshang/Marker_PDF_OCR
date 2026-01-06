@@ -1,0 +1,23 @@
+{
+  "document_name": "PRODUCT LICENSE AGREEMENT MORNINGSTAR INDEX DATA",
+  "contract_start": null,
+  "contract_end": null,
+  "business_activity": [
+    {
+      "description": "Data provision related to Morningstar Indexes for exchange-traded funds and blended index creation."
+    },
+    {
+      "description": "Performance benchmark analysis for Licensee Product."
+    },
+    {
+      "description": "Creation of Informational Materials (prospectuses, reports, etc.) incorporating Performance Benchmark Analysis."
+    }
+  ],
+  "key_terms": [
+    "Licensing of Morningstar Indexes",
+    "Use of Morningstar Marks",
+    "Restrictions on use and distribution of data",
+    "Disclaimer of warranties and liability"
+  ],
+  "additional_notes": "The agreement outlines specific terms regarding fees, notices, and limitations of liability.  It emphasizes the non-sponsored nature of the Morningstar Indexes and disclaims any guarantees regarding their accuracy or suitability for investment decisions."
+}

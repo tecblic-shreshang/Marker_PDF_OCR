@@ -1,0 +1,268 @@
+{
+  "table_of_contents": [
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES Reuters DataScope Real-time",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          17.984886649874056,
+          98.22083704363313
+        ],
+        [
+          251.7884130982368,
+          98.22083704363313
+        ],
+        [
+          251.7884130982368,
+          119.21460373998218
+        ],
+        [
+          17.72216796875,
+          119.21460373998218
+        ]
+      ]
+    },
+    {
+      "title": "Account Contact",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          18.0126953125,
+          263.5361328125
+        ],
+        [
+          80.7666015625,
+          263.5361328125
+        ],
+        [
+          80.7666015625,
+          270.9365234375
+        ],
+        [
+          18.0126953125,
+          270.9365234375
+        ]
+      ]
+    },
+    {
+      "title": "a Thomson Reuters company",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          364.61181640625,
+          140.95814781834372
+        ],
+        [
+          471.3539042821159,
+          140.95814781834372
+        ],
+        [
+          471.3539042821159,
+          149.20569902048084
+        ],
+        [
+          364.61181640625,
+          149.20569902048084
+        ]
+      ]
+    },
+    {
+      "title": "Thomson Reuters Account Manager",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          366.064453125,
+          263.5361328125
+        ],
+        [
+          497.3828125,
+          261.8916015625
+        ],
+        [
+          496.220703125,
+          269.2919921875
+        ],
+        [
+          364.90234375,
+          270.9365234375
+        ]
+      ]
+    },
+    {
+      "title": "Notes :",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          19.1748046875,
+          510.2158203125
+        ],
+        [
+          44.7412109375,
+          510.2158203125
+        ],
+        [
+          43.5791015625,
+          519.2607421875
+        ],
+        [
+          18.0126953125,
+          519.2607421875
+        ]
+      ]
+    },
+    {
+      "title": "TRSC ORDER FORM - ENTERPRISE SERVICES Reuters DataScope Real-time",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          17.23551637279597,
+          97.47105966162066
+        ],
+        [
+          251.7884130982368,
+          97.47105966162066
+        ],
+        [
+          251.7884130982368,
+          119.228515625
+        ],
+        [
+          17.23551637279597,
+          119.228515625
+        ]
+      ]
+    },
+    {
+      "title": "Jsage rights for Information",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          21.78955078125,
+          133.20703125
+        ],
+        [
+          119.98779296875,
+          133.20703125
+        ],
+        [
+          118.82568359375,
+          139.78515625
+        ],
+        [
+          20.62744140625,
+          139.78515625
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "Line",
+          81
+        ],
+        [
+          "TableCell",
+          65
+        ],
+        [
+          "Span",
+          37
+        ],
+        [
+          "Text",
+          17
+        ],
+        [
+          "ListItem",
+          12
+        ],
+        [
+          "Table",
+          7
+        ],
+        [
+          "SectionHeader",
+          5
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 8,
+        "llm_error_count": 7,
+        "llm_tokens_used": 34832,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "surya",
+      "block_counts": [
+        [
+          "TableCell",
+          79
+        ],
+        [
+          "Line",
+          19
+        ],
+        [
+          "Span",
+          6
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Table",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Text",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 3,
+        "llm_error_count": 3,
+        "llm_tokens_used": 14919,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data\\Labranche UK87303 RDRT - Prepared"
+}
